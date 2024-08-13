@@ -4,8 +4,9 @@
 // Encode the canvas record
 STATUS_CODE gif_createGIF(GIFCanvas *canvas, bool freeCanvasRecord, bool createGIFOnError);
 
-
+//
 // Create a canvas record
+//
 GIFCanvas *gif_canvasCreate(u16 canvasWidth, u16 canvasHeight);
 
 STATUS_CODE gif_canvasAddGlobalColorTable(GIFCanvas *canvas, gif_colorTable *clrTable);
@@ -26,7 +27,9 @@ STATUS_CODE gif_canvasUpdateHeight(GIFCanvas *canvas, u16 canvasHeight);
 STATUS_CODE gif_canvasPrependFrame(GIFCanvas *canvas, GIFFrame *frame);
 
 
+//
 // Create a frame record
+//
 GIFFrame *gif_frameCreate(u16 frameWidth, u16 frameHeight, u16 imageLeftPosition, u16 imageTopPosition);
 
 STATUS_CODE gif_frameAddLocalColorTable(GIFFrame *frame, gif_colorTable *clrTable);
